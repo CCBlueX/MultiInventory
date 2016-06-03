@@ -1,0 +1,9 @@
+name: 'MultiInventory'
+version: 1.0
+authors: [CCBlueX]
+
+main: net.ccbluex.multiinventory.MultiInventory
+
+commands:
+  multiinventory:
+    aliases: [minv]
