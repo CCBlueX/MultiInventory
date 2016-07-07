@@ -15,7 +15,7 @@ import net.ccbluex.multiinventory.MultiInventory;
  */
 public class MultiInventoryCommand implements CommandExecutor {
 	
-	private String[] commands = new String[]{
+	private String[] commands = new String[] {
 			"/reload"
 	};
 

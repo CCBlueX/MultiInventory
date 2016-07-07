@@ -78,7 +78,7 @@ public class Listeners implements Listener {
 				e1.printStackTrace();
 			}
 			//Clear the current Inventory.
-			p.getInventory().clear();
+			InventoryUtils.clearInventory(p);
 			//Load the inventory from the next world.
 			boolean result = InventoryUtils.loadInventory(p, p.getWorld());
 			if(!result) {
